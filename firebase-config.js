@@ -2,11 +2,11 @@
 // Ambil dari Firebase Console > Project settings > Your apps > Web app.
 // Jangan pernah menaruh private key/service account di aplikasi browser.
 export const firebaseConfig = {
-  apiKey: "ISI_API_KEY",
-  authDomain: "ISI_PROJECT.firebaseapp.com",
-  projectId: "ISI_PROJECT",
-  storageBucket: "ISI_PROJECT.appspot.com",
-  messagingSenderId: "ISI_SENDER_ID",
-  appId: "ISI_APP_ID"
+  apiKey: "AIzaSyA11Ht_4tpER_VCu4CZ1pdLkxLL7-uWL18",
+  authDomain: "jasadekat-5600f.firebaseapp.com",
+  projectId: "jasadekat-5600f",
+  storageBucket: "jasadekat-5600f.firebasestorage.app",
+  messagingSenderId: "21065842577",
+  appId: "1:21065842577:web:3c1562d67fc3463f82a430"
 };
-export const firebaseEnabled = !Object.values(firebaseConfig).some(v => String(v).startsWith("ISI_"));
+export const firebas vgeEnabled = !Object.values(firebaseConfig).some(v => String(v).startsWith("ISI_"));
