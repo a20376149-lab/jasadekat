@@ -9,4 +9,6 @@ export const firebaseConfig = {
   messagingSenderId: "21065842577",
   appId: "1:21065842577:web:3c1562d67fc3463f82a430"
 };
+
+export const firebaseEnabled = true;
 export const firebas vgeEnabled = !Object.values(firebaseConfig).some(v => String(v).startsWith("ISI_"));
