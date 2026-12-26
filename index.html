@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#087f5b">
+<meta name="description" content="Temukan penyedia jasa di sekitar Anda dengan JasaDekat.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<title>JasaDekat — Temukan jasa di sekitar</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="JasaDekat beranda"><span class="brand-mark">JD</span><span>Jasa<span class="brand-green">Dekat</span><small>Solusi ada di sekitar</small></span></a>
+  <div class="top-actions"><span id="modeBadge" class="mode-badge">Mode demo</span><button id="accountBtn" class="avatar-btn" aria-label="Akun">👤</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">BANTUAN LOKAL, LEBIH MUDAH</span><h1>Butuh bantuan?<br><em>Temukan jasa terdekat.</em></h1><p>Cari teknisi, tukang, servis, dan berbagai jasa di sekitar lokasi Anda.</p></div>
+  <div class="hero-art" aria-hidden="true"><div class="art-pin">⌖</div><div class="art-card"><b>Jasa terpercaya</b><span>Temukan di sekitar Anda</span><div class="art-stars">★★★★★</div></div></div>
+</section>
+<section class="search-panel">
+  <label class="search-label" for="searchInput">Cari layanan yang Anda butuhkan</label>
+  <div class="search-row"><span>⌕</span><input id="searchInput" placeholder="Contoh: servis AC, tukang listrik..." autocomplete="off"><button id="searchBtn">Cari jasa</button></div>
+  <div class="location-row"><span>📍</span><span id="locationText">Lokasi belum dibagikan</span><button id="locateBtn" class="text-btn">Gunakan lokasi saya</button></div>
+</section>
+<section class="categories-section">
+  <div class="section-heading"><div><span class="eyebrow">PILIH KEBUTUHAN</span><h2>Kategori jasa</h2></div><button class="text-btn" id="allCategories">Lihat semua</button></div>
+  <div class="categories" id="categories"></div>
+</section>
+<section class="results-section">
+  <div class="section-heading"><div><span class="eyebrow">TEMUKAN BANTUAN</span><h2 id="resultsTitle">Penyedia jasa pilihan</h2><p class="muted" id="resultsSub">Contoh data untuk mencoba aplikasi.</p></div><select id="sortSelect" aria-label="Urutkan"><option value="near">Terdekat</option><option value="rating">Rating tertinggi</option><option value="new">Terbaru</option></select></div>
+  <div id="providerList" class="provider-grid"></div>
+  <div id="emptyState" class="empty hidden"><div>🔎</div><b>Belum ada penyedia jasa</b><p>Coba kata kunci atau kategori lain.</p><button class="secondary-btn" id="resetSearch">Tampilkan semua</button></div>
+</section>
+<section class="join-banner"><div><span class="eyebrow">PUNYA KEAHLIAN?</span><h2>Dapatkan pelanggan baru dari sekitar Anda.</h2><p>Daftarkan layanan Anda di JasaDekat.</p></div><button id="joinBtn">Daftar sebagai penyedia jasa <span>→</span></button></section>
+</main>
+<nav class="bottom-nav"><button class="active" data-tab="home"><span>⌂</span>Beranda</button><button data-tab="search"><span>⌕</span>Cari</button><button data-tab="join"><span>＋</span>Daftar jasa</button><button data-tab="account"><span>♙</span>Akun</button></nav>
+<div id="modalRoot" class="modal-root hidden" role="dialog" aria-modal="true"><div class="modal-backdrop" id="modalBackdrop"></div><div class="modal-card"><button class="close-btn" id="closeModal" aria-label="Tutup">×</button><div id="modalContent"></div></div></div>
+<div id="toast" class="toast" role="status"></div>
+<footer><span class="brand-mark small">JD</span> JasaDekat <span>•</span> Bantu usaha lokal berkembang <small>Versi 1.0 · Indonesia</small></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
